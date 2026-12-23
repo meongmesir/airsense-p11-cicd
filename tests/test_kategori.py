@@ -20,9 +20,9 @@ def test_kategori_sedang():
 
 
 def test_kategori_tidak_sehat_pm25_60():
-    # Kasus demo gagal pertama: nanti sengaja ditulis salah untuk run merah CI
+    # Perbaikan sesuai standar PermenLHK P.14/2020 (55.4 < 60 <= 150.4 = Tidak Sehat)
     res = kategori_pm25(60)
-    assert res["kategori"] == "Sedang"
+    assert res["kategori"] == "Tidak Sehat"
 
 
 def test_kategori_sangat_tidak_sehat():
